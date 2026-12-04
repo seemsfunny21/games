@@ -283,3 +283,6 @@ body.game-screen .flow-board .tile{touch-action:none!important;-webkit-user-sele
 .campaign-level.selected{outline:3px solid #54baff;outline-offset:1px;box-shadow:0 0 0 3px #174c75,0 0 12px #49acfa72}
 .campaign-level:disabled{opacity:1;color:#8b94a2;background:#27303d;border-color:#394655;box-shadow:none;cursor:default}
 body.game-screen .score{font-size:clamp(10px,2.45vw,13px);line-height:1.25}
+
+/* Center-first typography. Existing explicit left/right rules remain for readable tables, long instructions and icon-led rows. */
+body { text-align: center; }
